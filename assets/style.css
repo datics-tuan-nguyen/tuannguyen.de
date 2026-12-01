@@ -145,3 +145,18 @@ footer a { color: var(--muted); }
 .legal h1 { font-size: 40px; margin-bottom: 28px; }
 .legal h2 { font-size: 24px; margin: 36px 0 10px; }
 .legal p, .legal li { color: var(--text); }
+
+/* testimonials */
+.quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.quotes.letters { grid-template-columns: repeat(2, 1fr); margin-bottom: 20px; }
+@media (max-width: 900px) { .quotes { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) { .quotes, .quotes.letters { grid-template-columns: 1fr; } }
+.quote {
+  margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px; display: flex; flex-direction: column; gap: 18px;
+}
+.quote blockquote { margin: 0; font-family: var(--serif); font-size: 17px; line-height: 1.55; }
+.quote.letter { background: var(--accent-soft); border-color: transparent; }
+.quote.letter blockquote { font-size: 19px; }
+.quote figcaption { margin-top: auto; font-size: 14px; color: var(--muted); }
+.quote figcaption strong { display: block; color: var(--text); font-size: 15px; }
