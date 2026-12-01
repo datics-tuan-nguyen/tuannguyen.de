@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuan Nguyen – Speaker on applied AI, DevSecOps and data platforms</title>
+  <meta name="description" content="Tuan Nguyen is a software and DevSecOps engineer with 14+ years of experience. He speaks about putting LLMs into real business processes safely, least-privilege security for AI agents and serious ops for small teams.">
+  <link rel="canonical" href="https://tuannguyen.de/">
+  <link rel="alternate" hreflang="en" href="https://tuannguyen.de/">
+  <link rel="alternate" hreflang="de" href="https://tuannguyen.de/de/">
+  <link rel="alternate" hreflang="x-default" href="https://tuannguyen.de/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Tuan Nguyen – Speaker on applied AI, DevSecOps and data platforms">
+  <meta property="og:description" content="Talks on LLMs in real business processes, least privilege for AI agents and serious ops for small teams.">
+  <meta property="og:url" content="https://tuannguyen.de/">
+  <meta property="og:image" content="https://tuannguyen.de/assets/press/tuan-nguyen-stage.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Minh Tuan Nguyen",
+    "alternateName": "Tuan Nguyen",
+    "url": "https://tuannguyen.de/",
+    "image": "https://tuannguyen.de/assets/press/tuan-nguyen-headshot.jpg",
+    "jobTitle": "Software & DevSecOps Engineer, Managing Director",
+    "worksFor": { "@type": "Organization", "name": "Datics Consulting (Nguyen Industries GmbH)" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Ingolstadt", "addressCountry": "DE" },
+    "knowsLanguage": ["en", "de"],
+    "knowsAbout": ["Large language models", "DevSecOps", "Data engineering", "Microsoft Azure", "Databricks", "Kubernetes"],
+    "sameAs": ["https://www.linkedin.com/company/daticsconsulting/"]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/">Tuan Nguyen</a>
+      <nav aria-label="Main">
+        <a href="#talks">Talks</a>
+        <a href="#formats">Formats</a>
+        <a href="#about">About</a>
+        <a href="#kit">Speaker kit</a>
+        <a class="lang" href="/de/" hreflang="de" lang="de">Deutsch</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Speaker · Engineer · Founder</p>
+          <h1>AI that does real work, without losing control.</h1>
+          <p class="lead">I'm Tuan Nguyen, a software and DevSecOps engineer from Ingolstadt. I build AI systems that run on real company mail, invoices and data, and I talk about what it takes to make them useful, secure and affordable.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:tuan.nguyen@datics-consulting.com?subject=Speaking%20request">Invite me to speak</a>
+            <a class="btn btn-ghost" href="#talks">See talk topics</a>
+          </div>
+          <ul class="facts">
+            <li><strong>14+ years</strong>in software, DevOps and data</li>
+            <li><strong>5 industries</strong>automotive, energy, finance, healthcare, e-commerce</li>
+            <li><strong>EN · DE</strong>talks in English or German</li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <img src="/assets/tuan-nguyen.jpg" width="720" height="900" alt="Portrait of Tuan Nguyen">
+        </div>
+      </div>
+
+      <section id="talks" aria-labelledby="talks-h">
+        <div class="section-head">
+          <h2 id="talks-h">Talk topics</h2>
+          <p>Every talk is built on systems I run in production, with real numbers, real mistakes and code you can take home. Each can be tailored to your audience and length.</p>
+        </div>
+        <div class="talks">
+          <article class="talk">
+            <h3>An AI assistant that reads the company inbox and never sends on its own</h3>
+            <p>How a small company lets an LLM triage every incoming mail in five mailboxes, flag payment demands, remove phishing and draft replies, while a human stays in charge of everything that leaves the house.</p>
+            <ul>
+              <li>Treating mail as untrusted input: structured output, no tools, no prompt-injection path to actions</li>
+              <li>Choosing a model with a labelled sample set: accuracy vs. cost per mail</li>
+              <li>Human-in-the-loop sending that people actually use</li>
+            </ul>
+            <ul class="tags"><li>LLMs</li><li>Agents</li><li>Security</li><li>Microsoft 365</li></ul>
+          </article>
+          <article class="talk">
+            <h3>Vision LLMs vs. the shoebox of receipts</h3>
+            <p>Automating expense reports, travel accounting and bookkeeping with vision models: what extraction with structured output gets right, where it fails, and how to benchmark models for accuracy and cost before you commit.</p>
+            <ul>
+              <li>Benchmarking extraction models on your own documents</li>
+              <li>E-invoices (XRechnung, ZUGFeRD) next to scanned receipts</li>
+              <li>Fraud checks on payment demands and review flows for finance</li>
+            </ul>
+            <ul class="tags"><li>Vision LLMs</li><li>Document AI</li><li>Finance</li></ul>
+          </article>
+          <article class="talk">
+            <h3>Least privilege for AI agents in Microsoft 365</h3>
+            <p>An AI app with access to mailboxes and OneDrive is a very attractive target. A practical walk through scoping Graph permissions to exactly the mailboxes it needs, Entra ID sign-in, secrets, and the trade-offs Microsoft does not put in the docs.</p>
+            <ul>
+              <li>Application permissions limited by Exchange RBAC for Applications</li>
+              <li>When Sites.Selected is not enough, and what to do instead</li>
+              <li>Verifying the scope from outside, not trusting the config</li>
+            </ul>
+            <ul class="tags"><li>DevSecOps</li><li>Entra ID</li><li>Microsoft Graph</li></ul>
+          </article>
+          <article class="talk">
+            <h3>Serious ops for a tiny team</h3>
+            <p>CI/CD, security scanning, observability and backups without a platform team, and why we moved our AI apps from managed cloud services to a single well-run server. Lessons from enterprise DevOps applied at the scale of a two-person company.</p>
+            <ul>
+              <li>What to automate first, and what to skip</li>
+              <li>Managed cloud vs. one server: cost, effort and risk compared</li>
+              <li>Private-by-default access with zero open ports</li>
+            </ul>
+            <ul class="tags"><li>DevOps</li><li>Platform engineering</li><li>Cost</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="formats" aria-labelledby="formats-h">
+        <div class="two-col">
+          <div>
+            <div class="section-head">
+              <h2 id="formats-h">Formats</h2>
+              <p>Based in Ingolstadt, Germany. On site across Germany, Austria and Switzerland, remote anywhere.</p>
+            </div>
+            <ul class="formats">
+              <li>Keynote <span>30–45 min</span></li>
+              <li>Conference talk <span>20–45 min</span></li>
+              <li>Hands-on workshop <span>half or full day</span></li>
+              <li>Panel or fireside chat <span>any length</span></li>
+              <li>Meetup or in-house session <span>30–60 min</span></li>
+            </ul>
+          </div>
+          <div id="about">
+            <div class="section-head">
+              <h2>About</h2>
+            </div>
+            <p>Tuan holds a Master's in Information Systems from Friedrich-Alexander-Universität Erlangen-Nürnberg and has worked on software, DevOps, data and AI projects since 2012, from manufacturing IT in Shenyang and research in Tokyo and Wellington to data platforms for large companies in automotive, energy, finance and healthcare.</p>
+            <p>Today he runs Datics Consulting, where he builds data platforms and DevSecOps for clients and AI tools for his own company. He has presented an IoT and machine learning showcase at conferences and workshops, and is a certified Scrum Master and Product Owner.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="kit" aria-labelledby="kit-h">
+        <div class="section-head">
+          <h2 id="kit-h">Speaker kit</h2>
+          <p>Everything an organiser needs for the programme. Free to use for announcing a talk.</p>
+        </div>
+        <div class="two-col">
+          <div>
+            <div class="bio-box">
+              <h3>Short bio <button class="copy" data-copy="bio-short" type="button">Copy</button></h3>
+              <p id="bio-short">Tuan Nguyen is a software and DevSecOps engineer and founder of Datics Consulting in Ingolstadt. With 14+ years in automotive, energy, finance and healthcare, he builds AI systems that work on real company mail, invoices and data, safely and at low cost.</p>
+            </div>
+            <div class="bio-box">
+              <h3>Long bio <button class="copy" data-copy="bio-long" type="button">Copy</button></h3>
+              <p id="bio-long">Tuan Nguyen is a software and DevSecOps engineer and Managing Director of Datics Consulting (Nguyen Industries GmbH) in Ingolstadt, Germany. Since 2012 he has built software, CI/CD pipelines, data platforms and AI solutions for companies in automotive, energy, financial services, healthcare and e-commerce, with stations in Germany, China, Japan and New Zealand. Today he designs data platforms on Databricks and Kubernetes for clients and builds LLM-based tools for his own company: an email assistant that triages and drafts replies across company mailboxes, and an expense platform that reads receipts with vision models. His talks focus on putting AI into real business processes without giving up security, cost control or human oversight. Tuan holds a Master's in Information Systems from FAU Erlangen-Nürnberg.</p>
+            </div>
+          </div>
+          <div>
+            <div class="photos">
+              <a href="/assets/press/tuan-nguyen-headshot.jpg" download><img src="/assets/tuan-nguyen-square.jpg" width="400" height="389" alt="Headshot of Tuan Nguyen" loading="lazy"></a>
+              <a href="/assets/press/tuan-nguyen-portrait.jpg" download><img src="/assets/tuan-nguyen.jpg" width="720" height="900" alt="Portrait of Tuan Nguyen" loading="lazy"></a>
+              <a href="/assets/press/tuan-nguyen-stage.jpg" download><img src="/assets/tuan-nguyen-stage-thumb.jpg" width="600" height="400" alt="Tuan Nguyen, landscape photo" loading="lazy"></a>
+            </div>
+            <p class="small">Click a photo to download it in high resolution (JPG, up to 2400 px).</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Planning an event?</h2>
+        <p>Tell me about your audience, date and format. I usually reply within two working days and am happy to shape a talk around your theme.</p>
+        <a class="btn btn-primary" href="mailto:tuan.nguyen@datics-consulting.com?subject=Speaking%20request">tuan.nguyen@datics-consulting.com</a>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Minh Tuan Nguyen</span>
+      <span><a href="https://www.linkedin.com/company/daticsconsulting/">LinkedIn</a> · <a href="/impressum.html" lang="de">Legal notice (Impressum)</a> · <a href="/datenschutz.html" lang="de">Privacy (Datenschutz)</a></span>
+    </div>
+  </footer>
+  <script src="/assets/copy.js" defer></script>
+</body>
+</html>
