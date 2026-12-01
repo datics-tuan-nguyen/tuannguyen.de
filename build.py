@@ -401,6 +401,7 @@ def page(k):
     </div>
   </footer>
   <script src="/assets/copy.js" defer></script>
+  <script src="/assets/contact.js" defer></script>
 </body>
 </html>
 '''
